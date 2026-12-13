@@ -63,7 +63,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" alt="Streamlit" title="Streamlit" width="50" height="50"/>
 </p>
 
-<sub>Also: Librosa · Soundfile · Excel · Overleaf · DSA · DBMS · OS · Computer Networks</sub>
+
 
 ---
 
